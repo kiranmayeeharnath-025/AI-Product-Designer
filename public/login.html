@@ -1,0 +1,58 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | AI Product Designer</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body class="auth-page">
+
+<header class="navbar">
+    <a href="/" class="logo">✦ AI Product Designer</a>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/register">Create Account</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <h1>Welcome Back!</h1>
+        <p>Login to access your saved product designs.</p>
+
+        <form id="loginForm">
+            <label for="loginEmail">Email address</label>
+            <input
+                type="email"
+                id="loginEmail"
+                name="email"
+                placeholder="Enter your email"
+                required>
+
+            <label for="loginPassword">Password</label>
+            <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Enter your password"
+                required>
+
+            <button type="submit" class="auth-btn">Login</button>
+            <p id="loginMessage" class="auth-message" role="status"></p>
+        </form>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="/register">Create an account</a>
+        </p>
+
+        <a href="/">Back to Home</a>
+    </section>
+</main>
+
+</body>
+</html>
+```

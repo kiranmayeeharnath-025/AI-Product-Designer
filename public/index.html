@@ -1,0 +1,149 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Designer</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">✦ AI Product Designer</a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="#designer">Designer</a>
+        <a href="/history">My History</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="account-actions">
+        <span id="userName"></span>
+        <a href="/login" id="loginLink">Login</a>
+        <a href="/register" id="registerLink">Register</a>
+        <button id="logoutBtn" type="button" hidden>Logout</button>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Turn Your Ideas Into Beautiful Products</h1>
+            <p>
+                Describe your product using text or voice.
+                Get a product concept, recommended materials,
+                useful features and step-by-step design instructions.
+            </p>
+            <a href="#designer" class="primary-btn">Start Designing →</a>
+        </div>
+    </section>
+
+    <section class="designer-section" id="designer">
+        <div class="section-heading">
+            <h2>Create Your Dream Product</h2>
+            <p>Describe your product and mention the color you want.</p>
+        </div>
+
+        <div class="designer-container">
+            <div class="control-panel">
+                <form id="designForm">
+                    <label for="prompt">Product description</label>
+
+                    <textarea
+                        id="prompt"
+                        name="prompt"
+                        rows="6"
+                        placeholder="Example: Design a modern chopping board made of bamboo with an attachable knife and a matte black finish."
+                        required></textarea>
+
+                    <div class="voice-area">
+                        <button id="voiceBtn" type="button" class="voice-btn">
+                            🎙️ Speak Your Idea
+                        </button>
+                        <p id="voiceStatus" aria-live="polite">
+                            Click to describe your idea by voice.
+                        </p>
+                        <span id="voiceText"></span>
+                    </div>
+
+                    <label for="category">Product category</label>
+                    <select id="category" name="category">
+                        <option value="Technology">Technology</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Furniture">Furniture</option>
+                        <option value="Automotive">Automotive</option>
+                        <option value="Home & Lifestyle">Home & Lifestyle</option>
+                        <option value="Kitchen">Kitchen</option>
+                        <option value="Beauty">Beauty</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="style">Design style</label>
+                    <select id="style" name="style">
+                        <option value="Modern">Modern</option>
+                        <option value="Minimal">Minimal</option>
+                        <option value="Futuristic">Futuristic</option>
+                        <option value="Luxury">Luxury</option>
+                        <option value="Industrial">Industrial</option>
+                        <option value="Eco-friendly">Eco-friendly</option>
+                        <option value="Classic">Classic</option>
+                    </select>
+
+                    <button type="submit" id="generateBtn" class="generate-btn">
+                        ✦ Generate Product Design →
+                    </button>
+                </form>
+            </div>
+
+            <div class="preview-panel">
+                <div class="preview-header">
+                    <h2>Your Product Canvas</h2>
+                </div>
+
+                <div id="preview" class="preview-area" aria-live="polite">
+                    <h3>Your design will appear here</h3>
+                    <p>
+                        Enter a product description and click
+                        Generate Product Design.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="about">
+        <div class="section-heading">
+            <h2>From Idea to Product Concept</h2>
+            <p>Explore product ideas and learn how to develop them.</p>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <h3>Voice Input</h3>
+                <p>Describe your product by speaking.</p>
+            </article>
+
+            <article class="feature-card">
+                <h3>AI Assistance</h3>
+                <p>Generate product descriptions and feature suggestions.</p>
+            </article>
+
+            <article class="feature-card">
+                <h3>Design Process</h3>
+                <p>Follow step-by-step instructions for planning your design.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>AI Product Designer — Turn creativity into concepts.</p>
+</footer>
+
+</body>
+</html>
+```
