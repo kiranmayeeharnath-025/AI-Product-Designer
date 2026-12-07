@@ -2,14 +2,3 @@ Flask
 python-dotenv
 requests
 gunicorn
-jsonify
-send_from_directory
-session
-redirect
-generate_password_hash
-check_password_hash
-load_dotenv
-sqlite3
-json
-os
-datetime
